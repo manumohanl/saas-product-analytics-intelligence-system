@@ -1,0 +1,33 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Raw/staging/processed data
+data/raw/
+data/staging/
+data/processed/
+data/sql_exports/
+data/powerbi_exports/
+
+# Logs
+logs/
+
+# Power BI files
+*.pbix
+*.pbit
+
+# System files
+.DS_Store
+Thumbs.db
+
+#CSVs
+*.csv
